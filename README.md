@@ -7,12 +7,7 @@
 
 <br>
 
-<a href="https://arywk40-hue.github.io"><img src="https://img.shields.io/badge/Portfolio-arywk40--hue.github.io-111827?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/ariyan-bhakat-730871315"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:ARYWK40@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://x.com/DjBh71983363"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
-<a href="https://leetcode.com/u/arwk90/"><img src="https://img.shields.io/badge/LeetCode-arwk90-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
-<a href="https://gssoc.girlscript.org/profile/139b1672-a7f0-49f5-b9db-fe88a0f15aab"><img src="https://img.shields.io/badge/GSSoC-Contributor-FF7139?style=for-the-badge" alt="GSSoC"></a>
+<a href="https://arywk40-hue.github.io"><img src="https://img.shields.io/badge/Portfolio-arywk40--hue.github.io-1a7f37?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/ariyan-bhakat-730871315"><img src="https://img.shields.io/badge/LinkedIn-1a7f37?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="mailto:ARYWK40@gmail.com"><img src="https://img.shields.io/badge/Email-1a7f37?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a> <a href="https://x.com/DjBh71983363"><img src="https://img.shields.io/badge/X-1a7f37?style=flat-square&logo=x&logoColor=white" alt="X"></a> <a href="https://leetcode.com/u/arwk90/"><img src="https://img.shields.io/badge/LeetCode-arwk90-1a7f37?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode"></a> <a href="https://gssoc.girlscript.org/profile/139b1672-a7f0-49f5-b9db-fe88a0f15aab"><img src="https://img.shields.io/badge/GSSoC-Contributor-1a7f37?style=flat-square" alt="GSSoC"></a>
 
 </div>
 
@@ -29,20 +24,15 @@ I'm a second-year **Data Science & AI** undergrad at **IIT Mandi** who builds wh
 
 ## Wins
 
-| | Competition | Project |
+| Place | Competition | Project |
 |:-:|---|---|
-| 🥇 | **1st Prize** · Aya Community Build & Learn Week | [Governance Budget Allocator](https://github.com/arywk40-hue/WEB3): role-based shared budgets in Rust on Soroban |
-| 🥈 | **2nd Prize** · HackBio | |
-| 🥉 | **2nd Runner-Up** · Weilliptic, Xpecto '26 (IIT Mandi) | [LexAudit](https://github.com/arywk40-hue/welliptic): AI contract review with an on-chain audit trail |
-| 🥉 | **3rd Prize** · Space Code, STAC Club | |
-| 🏅 | **5th Prize** · Simplify AI Hackathon 2025 | [FeelEase](https://github.com/arywk40-hue/FEEL-EASE-CHAT-BOT): multilingual mental-health chatbot |
+| **1st** | Aya Community Build & Learn Week | [Governance Budget Allocator](https://github.com/arywk40-hue/WEB3): role-based shared budgets in Rust on Soroban |
+| **2nd** | HackBio | |
+| **3rd** | Weilliptic, Xpecto '26 (IIT Mandi) | [LexAudit](https://github.com/arywk40-hue/welliptic): AI contract review with an on-chain audit trail |
+| **3rd** | Space Code, STAC Club | |
+| **5th** | Simplify AI Hackathon 2025 | [FeelEase](https://github.com/arywk40-hue/FEEL-EASE-CHAT-BOT): multilingual mental-health chatbot |
 
 **Leaderboards** · AIHack India (IIT Mandi SoM): **rank 16**, public score 0.768 on unsecured-loan default prediction · KRACKHACK: DINOv2 off-road segmentation, **40.5% mIoU** (6 classes) / 24.3% (10 classes)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <img src="assets/divider-light.svg" width="100%" alt="">
-</picture>
 
 ## Featured projects
 
@@ -79,11 +69,6 @@ One full paper-trade lifecycle completed so far. A multi-week paper run and a se
 
 **[Study Companion](https://github.com/arywk40-hue/Multimodal-2026)** · Python, FastAPI, React, Qwen, Gemma, BGE-M3 · team of four<br>
 Metrics come from a 22-question human-reviewed pilot. The 100-question benchmark with an independent judge is next.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <img src="assets/divider-light.svg" width="100%" alt="">
-</picture>
 
 ## More projects
 
@@ -155,8 +140,8 @@ Metrics come from a 22-question human-reviewed pilot. The 100-question benchmark
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=arywk40-hue&theme=transparent&hide_border=true&ring=A78BFA&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=8B949E&dates=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3&stroke=1F2A3C">
-  <img src="https://streak-stats.demolab.com?user=arywk40-hue&theme=transparent&hide_border=true&ring=7C3AED&fire=0891B2&currStreakLabel=7C3AED&sideLabels=59636E&dates=59636E&currStreakNum=1F2328&sideNums=1F2328&stroke=D8DEE8" alt="GitHub streak">
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=arywk40-hue&theme=transparent&hide_border=true&ring=3FB950&fire=56D364&currStreakLabel=3FB950&sideLabels=8B949E&dates=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3&stroke=30363D">
+  <img src="https://streak-stats.demolab.com?user=arywk40-hue&theme=transparent&hide_border=true&ring=1A7F37&fire=2DA44E&currStreakLabel=1A7F37&sideLabels=59636E&dates=59636E&currStreakNum=1F2328&sideNums=1F2328&stroke=D0D7DE" alt="GitHub streak">
 </picture>
 
 <br><br>
@@ -172,5 +157,5 @@ Metrics come from a 22-question human-reviewed pilot. The 100-question benchmark
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <img src="assets/footer-light.svg" width="100%" alt="build → break → understand → rebuild — WEAVER">
+  <img src="assets/footer-light.svg" width="100%" alt="build → break → understand → rebuild">
 </picture>
